@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:04e4ef84f1a7cc0ab21a6366cc31cad0b5bdbf291b3db1dd8cee6373551336b9
-size 355
+fileFormatVersion: 2
+guid: cebfacc247a640945a2c30b442202fca
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 162153
+  packageName: Low-Poly Simple Nature Pack
+  packageVersion: 1.24
+  assetPath: Assets/SimpleNaturePack/Prefabs/Rock_02.prefab
+  uploadId: 582302

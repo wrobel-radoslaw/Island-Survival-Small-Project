@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7cdce8649e981a1b9a48e4a6141cf3f77e5d034b2f64c139a1b265d5cbd69bcb
-size 405
+fileFormatVersion: 2
+guid: daf55c765d391c942b306a6a1483d9e7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 187485
+  packageName: URP Stylized Water Shader - Proto Series
+  packageVersion: 1.0
+  assetPath: Assets/Bitgem/StylisedWater/URP/Materials/greyboxing.mat
+  uploadId: 412673

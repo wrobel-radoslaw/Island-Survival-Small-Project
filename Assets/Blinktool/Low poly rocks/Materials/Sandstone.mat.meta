@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8ca73d9bc3a561cbcfc68f3eb14760f25f10c3abfa1593ea096d501914b4402d
-size 404
+fileFormatVersion: 2
+guid: 9d12ad93666e16a428f813d955b3c569
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 254461
+  packageName: Low poly rocks | Multiple variants
+  packageVersion: 1.0
+  assetPath: Assets/Blinktool/Low poly rocks/Materials/Sandstone.mat
+  uploadId: 582966

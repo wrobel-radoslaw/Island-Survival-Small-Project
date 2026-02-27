@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:70e75e2cf53c3d1789d49b940c8544e1fa96810fe588ccf0b769a02098ced593
-size 355
+fileFormatVersion: 2
+guid: 3cdafb3c2f54d434894928d72d282874
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 162153
+  packageName: Low-Poly Simple Nature Pack
+  packageVersion: 1.24
+  assetPath: Assets/SimpleNaturePack/Prefabs/Bush_01.prefab
+  uploadId: 582302

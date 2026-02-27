@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:04ee9435ea751a5807135f0c02aa9d1097d8d58a4402e38977de381316b8677a
-size 359
+fileFormatVersion: 2
+guid: 494f6d43e170e9145bc7865d243ee00b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 162153
+  packageName: Low-Poly Simple Nature Pack
+  packageVersion: 1.24
+  assetPath: Assets/SimpleNaturePack/Prefabs/Mushroom_02.prefab
+  uploadId: 582302

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:00655bee74826cc15e3e88e85d8876700800de23038116b95a9a27064243f7a9
-size 355
+fileFormatVersion: 2
+guid: e289bf5debb17f6459818c207d781953
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 162153
+  packageName: Low-Poly Simple Nature Pack
+  packageVersion: 1.24
+  assetPath: Assets/SimpleNaturePack/Prefabs/Tree_02.prefab
+  uploadId: 582302

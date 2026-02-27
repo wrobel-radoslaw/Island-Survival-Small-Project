@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b7391022610414e33c65bb83e4e4eb0acefb68a31379115f895d628d99236468
-size 382
+fileFormatVersion: 2
+guid: e609620400ea5ee418cc2bedc541a0e2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 254461
+  packageName: Low poly rocks | Multiple variants
+  packageVersion: 1.0
+  assetPath: Assets/Blinktool/Low poly rocks/Prefabs/Snowy/Rocks_Snowy_26.prefab
+  uploadId: 582966

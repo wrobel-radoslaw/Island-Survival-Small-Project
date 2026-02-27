@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:6843eaeac9e1e92e7ccd7d222d8134a46d360a8a204583fd7d2bf1c7c571269b
-size 380
+fileFormatVersion: 2
+guid: f58d25b9e504a4f41ab4a71cf87c1845
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 162153
+  packageName: Low-Poly Simple Nature Pack
+  packageVersion: 1.24
+  assetPath: Assets/SimpleNaturePack/SimpleNaturePack_2020.3_URP_v1.24.unitypackage
+  uploadId: 582302

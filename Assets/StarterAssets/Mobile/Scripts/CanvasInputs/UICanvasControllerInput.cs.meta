@@ -1,3 +1,19 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:53c570cf5718033cdc10471d9ff6d1edfd901c6bfee39b1e483b8bbd36d3cb5b
-size 522
+fileFormatVersion: 2
+guid: 4a300d010f57451488aa99000126fbd5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 196525
+  packageName: Starter Assets - FirstPerson | Updates in new CharacterController
+    package
+  packageVersion: 1.3
+  assetPath: Assets/StarterAssets/Mobile/Scripts/CanvasInputs/UICanvasControllerInput.cs
+  uploadId: 691166

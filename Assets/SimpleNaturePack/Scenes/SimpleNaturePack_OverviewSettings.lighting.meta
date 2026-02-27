@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:89056a53a95e50838e19971d993daafa44c9c5d91c5a8dc68525d8ab47ba89b3
-size 428
+fileFormatVersion: 2
+guid: a4b7bfd2efa570d46b66679603ca2b9c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4890085278179872738
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 162153
+  packageName: Low-Poly Simple Nature Pack
+  packageVersion: 1.24
+  assetPath: Assets/SimpleNaturePack/Scenes/SimpleNaturePack_OverviewSettings.lighting
+  uploadId: 582302

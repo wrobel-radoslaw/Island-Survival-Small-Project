@@ -1,3 +1,5 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9893ccd55a72201c1dc024ca613d837577205570ea963b5ca0e0edeb5eb9458f
-size 125
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Neuston.UnusedAssetFinder.Editor.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+</Solution>

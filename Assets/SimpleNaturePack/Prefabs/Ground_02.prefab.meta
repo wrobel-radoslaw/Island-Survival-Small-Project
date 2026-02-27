@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:bed3dc8f26ec8a4b9905d56a9acca3f39cebfd65c1af4ad98558c20d94612b8e
-size 357
+fileFormatVersion: 2
+guid: e2e682b966e3f644392ffbfab511e0e2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 162153
+  packageName: Low-Poly Simple Nature Pack
+  packageVersion: 1.24
+  assetPath: Assets/SimpleNaturePack/Prefabs/Ground_02.prefab
+  uploadId: 582302

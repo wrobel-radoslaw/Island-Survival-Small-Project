@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:05392aff8e051991ba1a4368be48299b21813669cf9ea87e9e52752486e9b642
-size 358
+fileFormatVersion: 2
+guid: ac8efb728f1fb9b4092c4df591c827ca
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 162153
+  packageName: Low-Poly Simple Nature Pack
+  packageVersion: 1.24
+  assetPath: Assets/SimpleNaturePack/Prefabs/Flowers_01.prefab
+  uploadId: 582302

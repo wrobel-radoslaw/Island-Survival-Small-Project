@@ -1,3 +1,18 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:49d277a88abccc0821ce61679045514a0e4561f07ca3c2ac8df28e4b4080037e
-size 495
+fileFormatVersion: 2
+guid: cf39edffa406b4d4c8db438c744f592a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 187485
+  packageName: URP Stylized Water Shader - Proto Series
+  packageVersion: 1.0
+  assetPath: Assets/Bitgem/StylisedWater/URP/Scripts/Bitgem/VFX/StylisedWater/WaterVolumeHelper.cs
+  uploadId: 412673

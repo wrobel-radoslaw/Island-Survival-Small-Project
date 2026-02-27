@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d14c6834e30edbb1e27d21408048265a496002c48625b50401d2895f6f2dac89
-size 363
+fileFormatVersion: 2
+guid: 63b0b6d92c588294db184b2c48a9c01f
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 254461
+  packageName: Low poly rocks | Multiple variants
+  packageVersion: 1.0
+  assetPath: Assets/Blinktool/Low poly rocks/Demoscene.unity
+  uploadId: 582966

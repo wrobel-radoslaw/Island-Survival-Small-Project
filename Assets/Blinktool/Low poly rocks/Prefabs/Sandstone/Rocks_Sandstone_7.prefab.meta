@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:0bf5c4ff470cf639087b2e1b315f2df08698838c1b734ba480e8a4ac149416ce
-size 389
+fileFormatVersion: 2
+guid: a7f9f32ca6c83f64797e4cf8ca102c0c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 254461
+  packageName: Low poly rocks | Multiple variants
+  packageVersion: 1.0
+  assetPath: Assets/Blinktool/Low poly rocks/Prefabs/Sandstone/Rocks_Sandstone_7.prefab
+  uploadId: 582966

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:929a5d8eabd00531d87786d2a6cccf6742a86ddea181557cd263533ab7f89406
-size 382
+fileFormatVersion: 2
+guid: 2093c5f65fcbb29438c0a30402043903
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 254461
+  packageName: Low poly rocks | Multiple variants
+  packageVersion: 1.0
+  assetPath: Assets/Blinktool/Low poly rocks/Prefabs/Mossy/Rocks_Mossy_39.prefab
+  uploadId: 582966

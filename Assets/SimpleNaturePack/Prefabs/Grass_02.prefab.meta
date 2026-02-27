@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7d47ac90214b2e16139c5cb6cec80f69221e776a7b4b1145f73e1992f13d2682
-size 356
+fileFormatVersion: 2
+guid: ffbddc4ef9676cc419e81e06aaa836d8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 162153
+  packageName: Low-Poly Simple Nature Pack
+  packageVersion: 1.24
+  assetPath: Assets/SimpleNaturePack/Prefabs/Grass_02.prefab
+  uploadId: 582302

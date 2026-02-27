@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6705b6ea3558054287b7d2f5d777e8e, type: 3}
+  m_Name: Berries
+  m_EditorClassIdentifier: Assembly-CSharp::ItemsSO
+  itemName: Berries
+  icon: {fileID: 21300000, guid: 6682fd55835df9748bc235694d895cfc, type: 3}
+  maxStackSize: 10
+  itemPrefab: {fileID: 8414084064847682337, guid: 11462d69a021f0044ab80d9aad4c2ac6, type: 3}
+  handItemPrefab: {fileID: 8414084064847682337, guid: 753b4634f2b42e143a1735dd61e0283a, type: 3}
+  description: Restore your health and hunger

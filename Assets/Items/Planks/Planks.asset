@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6705b6ea3558054287b7d2f5d777e8e, type: 3}
+  m_Name: Planks
+  m_EditorClassIdentifier: Assembly-CSharp::ItemsSO
+  itemName: Planks
+  icon: {fileID: 21300000, guid: 058f77d8acee12f41bab2526d591e69e, type: 3}
+  maxStackSize: 20
+  itemPrefab: {fileID: 5523693658219849842, guid: 26942190a8767884ab2f97bd8a36169b, type: 3}
+  handItemPrefab: {fileID: 7047754811410859091, guid: bb4d18746690c404dbd5d0d099122f44, type: 3}
+  description: Useful for base construction

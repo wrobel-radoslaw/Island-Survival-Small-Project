@@ -1,3 +1,18 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:0774ced28cb7c5516d89ad1cee2570f714542a8b6e9eca7f73d3119cb652df38
-size 488
+﻿#region Using statements
+
+using UnityEditor;
+using UnityEngine;
+
+#endregion
+
+namespace Bitgem.Editor
+{
+    [CustomPropertyDrawer(typeof(Core.FlagEnumAttribute))]
+    public class EnumFlagsAttributeDrawer : PropertyDrawer
+    {
+        public override void OnGUI(Rect _position, SerializedProperty _property, GUIContent _label)
+        {
+            _property.intValue = EditorGUI.MaskField(_position, _label, _property.intValue, _property.enumNames);
+        }
+    }
+}

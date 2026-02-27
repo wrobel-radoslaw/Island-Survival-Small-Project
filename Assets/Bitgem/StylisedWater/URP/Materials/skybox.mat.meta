@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:79346d13c7a720d8cc71274f17b55573976dc3ab561cd92203b1175a504536ed
-size 401
+fileFormatVersion: 2
+guid: 2c569dc78b4a14a66a37c4a7386a4147
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 187485
+  packageName: URP Stylized Water Shader - Proto Series
+  packageVersion: 1.0
+  assetPath: Assets/Bitgem/StylisedWater/URP/Materials/skybox.mat
+  uploadId: 412673

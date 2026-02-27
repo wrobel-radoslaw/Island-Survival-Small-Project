@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:eb8a8b0f251b081639292fbc3dae408ae4fd3697480ea864797301d83b113719
-size 386
+fileFormatVersion: 2
+guid: b473957203929f0479b7a4d95da53f3a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 254461
+  packageName: Low poly rocks | Multiple variants
+  packageVersion: 1.0
+  assetPath: Assets/Blinktool/Low poly rocks/Prefabs/Granite/Rocks_Granite_32.prefab
+  uploadId: 582966
